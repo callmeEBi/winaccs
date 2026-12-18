@@ -51,3 +51,4 @@ PrivateLeviathanCaretaker
 FracturedBossToy
 LastMemeCreep
 WickedElkBroker
+ChaoticEgretCutie
