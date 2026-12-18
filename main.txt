@@ -20,8 +20,6 @@ AvatarCrone17
 AvatarCrone18
 AvatarCrone19
 AvatarCrone20
-AvatarCrone21
-AvatarCrone22
 sinbadinla1
 sinbadinla2
 sinbadinla3
@@ -51,3 +49,5 @@ VeneficWaxSupervisor
 PlasticFruitStoryteller
 PrivateLeviathanCaretaker
 FracturedBossToy
+LastMemeCreep
+WickedElkBroker
